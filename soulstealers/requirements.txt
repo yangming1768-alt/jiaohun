@@ -1,0 +1,12 @@
+# Ren'Py 游戏项目 —— 无需 pip 依赖
+#
+# Ren'Py 是独立的游戏引擎，自带 Python 运行时。
+# .rpy 脚本不能用系统 Python 执行，必须通过 Ren'Py SDK 运行。
+#
+# 下载 Ren'Py SDK: https://www.renpy.org/latest.html
+#
+# 如果你需要在项目之外用 Python 做辅助工具（如批量处理素材），
+# 以下是可能用到的包：
+#
+# Pillow>=10.0        # 图像处理（裁剪立绘等）
+# pydub>=0.25         # 音频处理（剪辑音效等）
