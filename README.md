@@ -55,25 +55,27 @@ jiaohun/
 
 ---
 
-## 如何运行游戏
+## 下载 & 运行游戏
+
+**[📦 前往 Releases 下载最新版](https://github.com/yangming1768-alt/jiaohun/releases/latest)**
 
 ### PC 端（Windows）
 
-1. 解压 `Soulstealers-0.1.0-dists/Soulstealers-0.1.0-pc.zip`
-2. 进入解压后的文件夹，双击 `Soulstealers.exe` 即可运行
+1. 下载 `Soulstealers-0.1.0-pc.zip` 并解压
+2. 双击 `Soulstealers.exe` 即可运行
 
 > 或者通过 Ren'Py Launcher 打开：下载 [Ren'Py SDK 8.0+](https://www.renpy.org/latest.html)，将项目目录设为本文件夹，选中 `soulstealers` 后点击"启动项目"。
 
 ### Mac 端
 
-1. 解压 `Soulstealers-0.1.0-dists/Soulstealers-0.1.0-mac.zip`
-2. 进入解压后的文件夹，双击 `Soulstealers.app` 运行
+1. 下载 `Soulstealers-0.1.0-mac.zip` 并解压
+2. 双击 `Soulstealers.app` 运行
 
 > 若出现"无法验证开发者"提示：前往「系统设置 → 隐私与安全性」，点击"仍要打开"即可。
 
 ### 安卓端
 
-1. 将 `Soulstealers-0.1.0-dists/` 中的 `.apk` 文件传到手机
+1. 下载 `.apk` 文件传到手机（或直接手机浏览器下载）
 2. 点击安装，系统会提示"来自未知来源"——**忽略安全风险通知，点击继续安装**
 3. 安装完成后即可直接打开游戏
 
