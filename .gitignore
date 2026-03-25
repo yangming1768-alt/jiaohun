@@ -1,0 +1,17 @@
+# Ren'Py 编译产物（自动生成，无需入库）
+*.rpyc
+*.rpyb
+soulstealers/game/cache/
+
+# 游戏存档（用户本地数据）
+soulstealers/game/saves/
+
+# 日志
+soulstealers/log.txt
+
+# 发行包（体积过大，建议放 GitHub Releases）
+Soulstealers-0.1.0-dists/
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini

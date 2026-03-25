@@ -1,0 +1,24 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": "3",
+    "icon_name": "\u53eb\u9b42",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "\u53eb\u9b42",
+    "numeric_version": 1,
+    "orientation": "sensorLandscape",
+    "package": "com.rongkunyang.soulstealers",
+    "permissions": [
+        "VIBRATE",
+        "INTERNET"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.0"
+}
